@@ -1,0 +1,16 @@
+title: Toni Kangas
+subtitle: Software Engineer
+photo: profile-2048.jpg
+favicon: favicon.png
+description: I work as a Senior Engineer at UpCloud to improve developer experience through better tooling, integrations, and user interfaces. I also teach courses on software development tools. Occasionally, I speak at meetups and conferences.
+cards:
+  - type: links
+    links:
+      - title: GitHub
+        description: See my GitHub profile for both personal and professional projects.
+        target: https://github.com/kangasta/
+      - title: LinkedIn
+        description: I am not very active on LinkedIn, but you can see my professional background there.
+        target: https://www.linkedin.com/in/tonikangas/
+og:
+  url: https://kangasta.fi/
