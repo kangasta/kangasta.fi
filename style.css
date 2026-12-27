@@ -8,6 +8,8 @@
     var(--foreground) 70%,
     var(--background)
   );
+  --title: color-mix(in srgb, var(--accent) 12%, var(--foreground));
+  --subtitle: color-mix(in srgb, var(--title) 82%, var(--background));
   --card-background: rgb(
     from var(--background) calc(r + 12) calc(g + 12) calc(b + 12)
   );
@@ -149,12 +151,14 @@ main {
 
 h1 {
   margin: 0;
+  color: var(--title);
   font-size: 1.5rem;
   line-height: 1.25;
 }
 
 .subtitle {
-  margin: 0.25rem 0 0;
+  margin: 0;
+  color: var(--subtitle);
   font-weight: 500;
 }
 
