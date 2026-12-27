@@ -9,10 +9,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@v2
-    - name: Copy static content to public directory
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.13"
+    - name: Install piacere
+      run: pip install -r requirements.txt
+    - name: Build site to public directory
       run: |
-        sh prepare.sh
-        cp public/index.html public/404.html
+        piacere build site.yaml
+        # Resolve assets from the root, as 404 page is served for any path
+        sed 's|<head>|<head><base href="/">|' public/index.html > public/404.html
     - name: Deploy to pages
       uses: JamesIves/github-pages-deploy-action@3.7.1
       with:
