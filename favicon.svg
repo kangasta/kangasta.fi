@@ -4,17 +4,26 @@
       color-scheme: light dark;
       --accent: #1f5fbf;
     }
+    /* Accent colors are usually darker in light mode, so use lighter shades. */
+    svg {
+      --light: color-mix(in srgb, var(--accent) 60%, white);
+      --dark: color-mix(in srgb, var(--accent) 70%, black);
+    }
     @media (prefers-color-scheme: dark) {
       :root {
         --accent: #8ab8ff;
       }
+      svg {
+        --light: var(--accent);
+        --dark: black;
+      }
     }
     .sky {
-      fill: var(--accent);
+      fill: var(--light);
     }
     .border {
       fill: none;
-      stroke: color-mix(in srgb, var(--accent) 65%, black);
+      stroke: color-mix(in srgb, var(--light) 65%, var(--dark));
       stroke-width: 4;
     }
   </style>
@@ -29,12 +38,12 @@
       <feComposite in="shapes" in2="grain" operator="arithmetic" k1="0" k2="1" k3="0.24" k4="-0.12"/>
     </filter>
     <linearGradient id="wave-1" gradientUnits="userSpaceOnUse" x1="0" y1="19" x2="0" y2="58">
-      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 58%, black)"/>
-      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 88%, black)"/>
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--light) 58%, var(--dark))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--light) 88%, var(--dark))"/>
     </linearGradient>
     <linearGradient id="wave-2" gradientUnits="userSpaceOnUse" x1="0" y1="49" x2="0" y2="100">
-      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 36%, black)"/>
-      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 66%, black)"/>
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--light) 36%, var(--dark))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--light) 66%, var(--dark))"/>
     </linearGradient>
   </defs>
   <g clip-path="url(#card)">
