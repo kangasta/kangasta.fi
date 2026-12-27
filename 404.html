@@ -1,163 +1,406 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<head>
+<head><base href="/">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Toni Kangas</title>
-  <style>
-    :root {
-      --blue: #88f;
-      --black: #222226;
-      --white: #EBE9E5;
-      --highlight-size: 1.25em;
-    }
-
-    @media screen and (min-width: 350px) {
-      :root {
-        --highlight-size: 1.5em;
-      }
-    }
-
-    @media screen and (min-width: 450px) {
-      :root {
-        --highlight-size: 2em;
-      }
-    }
-
-    @media screen and (min-width: 890px) {
-      :root {
-        --highlight-size: 3em;
-      }
-    }
-
-    body {
-      align-items: center;
-      background: var(--black);
-      color: var(--white);
-      display: flex;
-      flex-direction: column;
-      font-family: 'Source Sans Pro', sans-serif;
-      margin: 0;
-      min-height: 100vh;
-      padding: 0 2em;
-    }
-
-    .preview header,
-    .preview footer {
-      display: none;
-    }
-
-    .preview main {
-      font-size: 12px;
-    }
-
-    header {
-      text-align: center;
-      text-transform: uppercase;
-    }
-
-    main {
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-    }
-
-    h1 {
-      font-size: 1.5em;
-      font-weight: 300;
-      margin: 1em 0;
-    }
-
-    a {
-      color: var(--blue);
-      text-decoration: none;
-    }
-
-    a:visited {
-      color: var(--blue);
-    }
-
-    a:hover,
-    a:focus {
-      outline: none;
-      text-decoration: underline;
-    }
-
-    .flex-1 {
-      flex: 1;
-    }
-
-    .highlight {
-      flex-wrap: wrap;
-      font-size: var(--highlight-size);
-      display: flex;
-      justify-content: center;
-      row-gap: 1em;
-    }
-
-    img.profile {
-      border-radius: 50%;
-      height: 4.25em;
-      margin: 0.125em 0.5em;
-      width: auto;
-    }
-
-    .intro-container {
-      align-items: flex-start;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-    }
-
-    .intro-row {
-      background: var(--white);
-      border-radius: 0.08333em;
-      color: var(--black);
-      line-height: 1.25em;
-      margin: 0.125em;
-      padding: 0 0.25em;
-    }
-
-    footer {
-      font-size: 1.5em;
-      display: flex;
-    }
-
-    footer a {
-      margin: 1em;
-    }
-  </style>
-  <link rel="icon" type="image/png" href="favicon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400&display=swap" rel="stylesheet">
-  <meta property="og:title" content="Toni Kangas" />
-  <meta property="og:description" content="Hello! My name is Toni. I am a full-stack developer." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://kangasta.fi/" />
-  <meta property="og:image" content="https://kangasta.fi/preview.png" />
-  <meta name="description" content="Hello! My name is Toni. I am a full-stack developer.">
-  <meta name="theme-color" content="#222226" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="I work as a Senior Engineer at UpCloud to improve developer experience through better tooling, integrations, and user interfaces. I also teach courses on software development tools. Occasionally, I speak at meetups and conferences.">
+  <meta property="og:title" content="Toni Kangas">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kangasta.fi/">
+  <meta property="og:image" content="https://kangasta.fi/og-image.png">
+  <meta property="og:description" content="I work as a Senior Engineer at UpCloud to improve developer experience through better tooling, integrations, and user interfaces. I also teach courses on software development tools. Occasionally, I speak at meetups and conferences.">
+  <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  <header>
-    <h1>Toni Kangas</h1>
-  </header>
-  <main class="flex-1">
-    <div class="highlight">
-      <img alt="" aria-hidden="true" class="profile" src="profile-512px.jpg" height="512" width="512">
-      <div class="intro-container">
-        <span class="intro-row">Hello!</span>
-        <span class="intro-row">My name is Toni.</span>
-        <span class="intro-row">I am a full-stack developer.</span>
+<svg class="background background-mobile" viewBox="0 0 480 960" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+  <defs>
+    <filter id="background-mobile-filter" filterUnits="userSpaceOnUse" x="-50" y="-50" width="580" height="1060" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="4.8" result="shapes"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2"/>
+      <feColorMatrix values="1 0 0 0 0  1 0 0 0 0  1 0 0 0 0  0 0 0 0 1" result="grain"/>
+      <feComposite in="shapes" in2="grain" operator="arithmetic" k1="0" k2="1" k3="0.24" k4="-0.12"/>
+    </filter>
+    <linearGradient id="background-mobile-1" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0.0" y2="84.1">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 6%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 0%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-mobile-2" gradientUnits="userSpaceOnUse" x1="0" y1="99.5" x2="0.0" y2="107.4">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 16.9%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 5.1%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-mobile-3" gradientUnits="userSpaceOnUse" x1="0" y1="104.3" x2="0.0" y2="114.6">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 14.2%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 4.3%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-mobile-4" gradientUnits="userSpaceOnUse" x1="0" y1="108.7" x2="0.0" y2="121.3">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 20.1%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 6%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-mobile-5" gradientUnits="userSpaceOnUse" x1="0" y1="115.9" x2="0.0" y2="132.2">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 22.4%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 6.7%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-mobile-6" gradientUnits="userSpaceOnUse" x1="0" y1="124.5" x2="0.0" y2="145.1">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 23.2%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 7%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-mobile-7" gradientUnits="userSpaceOnUse" x1="0" y1="131.9" x2="0.0" y2="156.4">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 18.2%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 5.5%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-mobile-8" gradientUnits="userSpaceOnUse" x1="0" y1="149.8" x2="0.0" y2="183.5">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 18.4%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 5.5%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-mobile-9" gradientUnits="userSpaceOnUse" x1="0" y1="164.7" x2="0.0" y2="206.0">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 23.5%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 7.1%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-mobile-10" gradientUnits="userSpaceOnUse" x1="0" y1="189.3" x2="0.0" y2="243.1">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 19.2%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 5.8%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-mobile-11" gradientUnits="userSpaceOnUse" x1="0" y1="221.6" x2="0.0" y2="292.0">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 27.3%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 8.2%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-mobile-12" gradientUnits="userSpaceOnUse" x1="0" y1="269.0" x2="0.0" y2="363.5">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 26.4%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 7.9%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-mobile-13" gradientUnits="userSpaceOnUse" x1="0" y1="341.4" x2="0.0" y2="472.9">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 26.5%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 8%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-mobile-14" gradientUnits="userSpaceOnUse" x1="0" y1="396.0" x2="0.0" y2="555.5">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 32.1%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 9.6%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-mobile-15" gradientUnits="userSpaceOnUse" x1="0" y1="528.9" x2="0.0" y2="756.4">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 31%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 9.3%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-mobile-16" gradientUnits="userSpaceOnUse" x1="0" y1="623.9" x2="0.0" y2="899.9">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 33.9%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 10.2%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-mobile-17" gradientUnits="userSpaceOnUse" x1="0" y1="788.2" x2="0.0" y2="1148.2">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 35.7%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 10.7%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-mobile-18" gradientUnits="userSpaceOnUse" x1="0" y1="996.4" x2="0.0" y2="1462.9">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 37.3%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 11.2%, var(--background))"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#background-mobile-filter)">
+    <path d="M-50 -50H530V1010H-50Z" fill="url(#background-mobile-1)"/>
+    <path d="M-60 102C-56 102 -57 103 -52 103C-46 103 -48 100 -41 100C-38 100 -33 105 -30 105C-25 105 -24 100 -20 100C-15 100 -13 103 -8 103C-2 103 -3 100 2 100C6 100 7 104 12 104C15 104 16 100 21 100C26 100 26 104 32 104C39 104 40 100 44 100C50 100 49 104 56 104C60 104 62 100 65 100C68 100 69 104 73 104C76 104 77 101 80 101C82 101 82 102 84 102C90 102 91 100 95 100C98 100 101 103 104 103C108 103 109 101 114 101C119 101 118 104 123 104C126 104 128 99 131 99C134 99 136 103 138 103C142 103 141 101 144 101C148 101 148 103 151 103C154 103 155 100 157 100C162 100 162 103 168 103C173 103 173 100 177 100C179 100 179 102 181 102C184 102 185 100 188 100C192 100 192 104 197 104C200 104 200 101 203 101C207 101 210 104 213 104C219 104 220 100 224 100C226 100 226 103 230 103C233 103 235 100 240 100C242 100 245 104 248 104C249 104 250 101 253 101C260 101 260 103 265 103C267 103 268 100 269 100C271 100 271 103 274 103C278 103 281 100 285 100C289 100 290 103 296 103C297 103 298 101 300 101C304 101 305 103 309 103C313 103 313 100 317 100C321 100 320 102 324 102C330 102 329 99 335 99C338 99 340 103 343 103C348 103 348 101 354 101C357 101 358 103 361 103C364 103 363 101 366 101C368 101 371 103 373 103C374 103 375 101 378 101C384 101 383 104 389 104C393 104 393 99 396 99C399 99 401 103 406 103C408 103 409 100 413 100C415 100 416 103 419 103C421 103 421 101 425 101C427 101 428 102 429 102C431 102 432 101 433 101C437 101 439 103 442 103C444 103 446 101 449 101C453 101 454 105 460 105C463 105 465 100 468 100C471 100 473 103 477 103C481 103 480 100 484 100C488 100 490 103 496 103C499 103 499 100 502 100C506 100 507 104 511 104C514 104 517 98 522 98C525 98 526 103 531 103V1010H-68Z" fill="url(#background-mobile-2)"/>
+    <path d="M-54 107C-47 107 -44 103 -39 103C-31 103 -33 110 -23 110C-16 110 -17 105 -9 105C-3 105 -4 109 4 109C10 109 12 105 16 105C21 105 25 108 30 108C34 108 35 106 40 106C45 106 47 109 50 109C53 109 55 105 58 105C62 105 63 108 69 108C74 108 76 104 80 104C82 104 82 108 85 108C87 108 88 105 91 105C97 105 98 111 107 111C110 111 111 107 114 107C119 107 119 108 124 108C129 108 134 105 138 105C142 105 144 109 151 109C159 109 159 104 169 104C174 104 174 109 180 109C189 109 187 103 195 103C198 103 198 108 201 108C207 108 208 102 218 102C222 102 221 109 225 109C232 109 233 105 240 105C242 105 242 108 245 108C248 108 248 106 251 106C260 106 258 109 267 109C273 109 275 104 279 104C282 104 284 108 287 108C295 108 295 103 301 103C303 103 304 108 307 108C311 108 312 106 314 106C319 106 320 111 328 111C330 111 332 105 336 105C342 105 343 110 348 110C352 110 353 105 357 105C366 105 364 111 374 111C379 111 380 104 387 104C392 104 393 110 397 110C399 110 400 105 402 105C412 105 410 110 419 110C424 110 425 106 430 106C435 106 438 109 445 109C449 109 448 106 451 106C457 106 456 110 461 110C469 110 468 104 475 104C480 104 480 109 485 109C490 109 490 105 495 105C502 105 503 109 508 109C513 109 514 104 521 104C526 104 528 109 533 109V1010H-73Z" fill="url(#background-mobile-3)"/>
+    <path d="M-64 112C-57 112 -55 115 -50 115C-47 115 -46 109 -40 109C-34 109 -31 114 -25 114C-22 114 -21 110 -19 110C-13 110 -13 115 -9 115C-2 115 1 109 6 109C12 109 18 115 23 115C27 115 29 110 32 110C37 110 39 113 48 113C50 113 52 110 54 110C59 110 62 114 67 114C72 114 75 109 80 109C87 109 86 115 94 115C98 115 99 110 107 110C115 110 115 115 122 115C128 115 131 111 138 111C147 111 149 117 154 117C161 117 162 109 168 109C175 109 176 114 182 114C186 114 187 111 193 111C200 111 203 115 210 115C220 115 218 110 227 110C230 110 230 113 233 113C238 113 241 108 248 108C255 108 254 117 262 117C268 117 274 110 279 110C282 110 283 114 285 114C290 114 291 110 295 110C303 110 304 116 315 116C324 116 325 109 331 109C340 109 339 116 351 116C355 116 354 110 358 110C363 110 363 114 366 114C376 114 376 110 386 110C393 110 395 116 403 116C407 116 408 111 412 111C416 111 418 114 421 114C425 114 424 111 429 111C432 111 433 114 435 114C442 114 446 108 454 108C460 108 463 114 468 114C472 114 471 111 475 111C479 111 479 115 486 115C493 115 495 109 499 109C505 109 505 114 510 114C513 114 514 110 517 110C520 110 521 113 524 113C528 113 530 110 535 110V1010H-78Z" fill="url(#background-mobile-4)"/>
+    <path d="M-52 120C-44 120 -34 125 -25 125C-21 125 -20 118 -16 118C-12 118 -11 123 -4 123C2 123 4 117 8 117C13 117 15 123 20 123C29 123 31 114 46 114C59 114 63 127 72 127C75 127 76 119 80 119C88 119 88 123 98 123C105 123 108 117 114 117C120 117 122 122 127 122C132 122 131 117 137 117C140 117 140 123 144 123C154 123 156 117 168 117C177 117 180 124 189 124C199 124 199 118 209 118C220 118 219 124 231 124C236 124 240 118 246 118C255 118 258 125 272 125C281 125 283 114 295 114C301 114 304 124 310 124C321 124 322 116 329 116C338 116 338 125 348 125C356 125 361 118 369 118C379 118 379 125 393 125C397 125 399 117 402 117C410 117 411 125 420 125C428 125 434 114 443 114C447 114 448 124 454 124C458 124 462 118 467 118C477 118 479 125 489 125C499 125 500 115 506 115C520 115 521 126 532 126V1010H-86Z" fill="url(#background-mobile-5)"/>
+    <path d="M-80 130C-71 130 -70 134 -61 134C-53 134 -54 125 -45 125C-39 125 -37 132 -30 132C-26 132 -24 127 -18 127C-8 127 -7 133 2 133C8 133 12 125 19 125C30 125 33 134 40 134C55 134 56 124 68 124C76 124 79 134 84 134C90 134 94 125 98 125C109 125 109 131 116 131C126 131 124 128 135 128C144 128 148 131 155 131C167 131 174 125 182 125C188 125 193 133 202 133C211 133 215 124 222 124C233 124 237 133 244 133C251 133 250 128 255 128C261 128 262 135 271 135C279 135 282 128 296 128C301 128 301 132 306 132C322 132 325 125 335 125C342 125 351 135 359 135C366 135 367 128 372 128C379 128 385 135 392 135C408 135 412 122 423 122C426 122 427 133 433 133C442 133 450 127 460 127C471 127 469 133 479 133C486 133 487 128 495 128C504 128 509 134 515 134C524 134 523 127 531 127V1010H-96Z" fill="url(#background-mobile-6)"/>
+    <path d="M-67 138C-51 138 -51 143 -32 143C-25 143 -23 134 -10 134C3 134 1 142 12 142C28 142 28 133 42 133C47 133 51 141 56 141C65 141 66 136 73 136C77 136 79 142 87 142C102 142 109 134 122 134C129 134 131 140 139 140C146 140 150 135 155 135C166 135 166 145 173 145C196 145 189 135 211 135C222 135 227 145 237 145C249 145 253 133 271 133C280 133 280 143 292 143C299 143 299 135 307 135C314 135 317 142 325 142C347 142 351 129 363 129C373 129 381 143 392 143C400 143 401 135 406 135C427 135 421 146 441 146C452 146 456 128 476 128C488 128 490 142 505 142C518 142 525 134 538 134V1010H-104Z" fill="url(#background-mobile-7)"/>
+    <path d="M-51 159C-39 159 -33 165 -10 165C16 165 17 153 34 153C65 153 61 166 88 166C117 166 111 147 142 147C157 147 164 168 174 168C182 168 185 154 191 154C205 154 212 162 224 162C237 162 239 156 255 156C276 156 276 165 292 165C297 165 301 155 308 155C333 155 330 163 357 163C371 163 383 147 401 147C428 147 429 166 448 166C469 166 470 149 489 149C507 149 503 167 522 167C545 167 541 149 569 149V1010H-125Z" fill="url(#background-mobile-8)"/>
+    <path d="M-97 176C-88 176 -85 181 -76 181C-63 181 -56 166 -39 166C-29 166 -24 182 -11 182C8 182 8 171 21 171C47 171 63 186 85 186C105 186 127 159 145 159C173 159 168 189 202 189C213 189 219 171 227 171C242 171 252 184 265 184C288 184 293 168 331 168C341 168 347 181 358 181C386 181 392 159 418 159C439 159 444 185 480 185C498 185 500 166 522 166C550 166 550 184 587 184V1010H-142Z" fill="url(#background-mobile-9)"/>
+    <path d="M-58 204C-38 204 -39 194 -20 194C19 194 18 218 54 218C80 218 74 191 99 191C117 191 120 211 132 211C168 211 170 189 199 189C219 189 231 209 247 209C265 209 264 193 282 193C292 193 294 213 310 213C321 213 330 197 343 197C382 197 375 212 416 212C431 212 430 197 442 197C464 197 469 218 507 218C531 218 551 188 570 188V1010H-170Z" fill="url(#background-mobile-10)"/>
+    <path d="M-137 240C-123 240 -113 232 -92 232C-77 232 -68 250 -55 250C-32 250 -11 229 20 229C44 229 43 252 76 252C121 252 132 215 169 215C218 215 241 247 283 247C303 247 303 234 322 234C343 234 349 254 389 254C414 254 443 228 466 228C513 228 514 265 552 265V1010H-206Z" fill="url(#background-mobile-11)"/>
+    <path d="M-75 294C-35 294 -26 279 34 279C84 279 98 316 155 316C187 316 193 288 233 288C299 288 297 336 372 336C417 336 434 283 474 283C505 283 510 313 528 313C611 313 616 260 672 260V1010H-260Z" fill="url(#background-mobile-12)"/>
+    <path d="M-103 376C-9 376 -21 345 88 345C196 345 221 399 286 399C310 399 321 360 353 360C393 360 421 388 456 388C500 388 520 348 571 348V1010H-342Z" fill="url(#background-mobile-13)"/>
+    <path d="M-58 439C49 439 78 378 162 378C248 378 235 473 315 473C374 473 431 384 503 384C644 384 609 453 765 453V1010H-404Z" fill="url(#background-mobile-14)"/>
+    <path d="M-91 590C7 590 77 623 195 623C279 623 340 536 433 536C500 536 491 617 571 617V1010H-555Z" fill="url(#background-mobile-15)"/>
+    <path d="M-309 698C-212 698 -215 673 -103 673C1 673 -10 755 125 755C244 755 309 634 414 634C466 634 506 744 565 744V1010H-663Z" fill="url(#background-mobile-16)"/>
+    <path d="M-639 884C-519 884 -525 950 -375 950C-241 950 -233 821 -122 821C104 821 123 953 275 953C351 953 377 842 461 842C721 842 727 942 936 942V1010H-850Z" fill="url(#background-mobile-17)"/>
+    <path d="M-482 1121C-289 1121 -222 1038 158 1038C293 1038 412 1204 562 1204V1010H-1087Z" fill="url(#background-mobile-18)"/>
+  </g>
+</svg>
+<svg class="background background-desktop" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs>
+    <filter id="background-desktop-filter" filterUnits="userSpaceOnUse" x="-50" y="-50" width="2020" height="1180" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="10.1" result="shapes"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2"/>
+      <feColorMatrix values="1 0 0 0 0  1 0 0 0 0  1 0 0 0 0  0 0 0 0 1" result="grain"/>
+      <feComposite in="shapes" in2="grain" operator="arithmetic" k1="0" k2="1" k3="0.24" k4="-0.12"/>
+    </filter>
+    <linearGradient id="background-desktop-1" gradientUnits="userSpaceOnUse" x1="960.0" y1="0" x2="1106.8" y2="407.2">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 4%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 0%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-2" gradientUnits="userSpaceOnUse" x1="646.0" y1="232.6" x2="666.3" y2="289.0">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 8%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 2%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-3" gradientUnits="userSpaceOnUse" x1="340.3" y1="249.2" x2="360.6" y2="305.5">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 8%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 2%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-4" gradientUnits="userSpaceOnUse" x1="-87.0" y1="220.9" x2="-59.9" y2="296.0">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 8%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 2%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-5" gradientUnits="userSpaceOnUse" x1="1275.0" y1="203.8" x2="1305.0" y2="287.1">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 8%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 2%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-6" gradientUnits="userSpaceOnUse" x1="1725.3" y1="194.8" x2="1751.3" y2="267.0">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 8%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 2%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-7" gradientUnits="userSpaceOnUse" x1="2141.9" y1="179.4" x2="2177.2" y2="277.3">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 8%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 2%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-8" gradientUnits="userSpaceOnUse" x1="350.5" y1="46.1" x2="391.7" y2="160.4">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 10.5%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 4.5%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-9" gradientUnits="userSpaceOnUse" x1="1500.6" y1="-4.1" x2="1542.9" y2="113.3">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 10.5%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 4.5%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-10" gradientUnits="userSpaceOnUse" x1="2120.0" y1="13.5" x2="2167.4" y2="144.7">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 10.5%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 4.5%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-11" gradientUnits="userSpaceOnUse" x1="110.0" y1="-109.4" x2="180.1" y2="85.0">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 13%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 7%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-12" gradientUnits="userSpaceOnUse" x1="1721.8" y1="-28.6" x2="1773.1" y2="113.7">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 13%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 7%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-13" gradientUnits="userSpaceOnUse" x1="960.0" y1="432.8" x2="1179.5" y2="1041.6">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 5%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 2%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-14" gradientUnits="userSpaceOnUse" x1="960.0" y1="504.1" x2="1155.3" y2="1045.9">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 8.5%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 5.5%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-15" gradientUnits="userSpaceOnUse" x1="960.0" y1="571.6" x2="1132.4" y2="1049.9">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 9.2%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 6.2%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-16" gradientUnits="userSpaceOnUse" x1="960.0" y1="798.9" x2="1055.4" y2="1063.3">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 10.8%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 7.8%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-17" gradientUnits="userSpaceOnUse" x1="955.0" y1="432.8" x2="1174.5" y2="1041.6">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 4%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 6%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-18" gradientUnits="userSpaceOnUse" x1="1355.5" y1="389.7" x2="1387.9" y2="479.7">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 9.3%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 2.3%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-19" gradientUnits="userSpaceOnUse" x1="2129.7" y1="389.4" x2="2162.8" y2="481.0">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 9.1%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 2.1%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-20" gradientUnits="userSpaceOnUse" x1="90.1" y1="370.7" x2="129.9" y2="480.9">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 9.6%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 2.6%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-21" gradientUnits="userSpaceOnUse" x1="1954.3" y1="369.9" x2="1995.6" y2="484.3">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 8.5%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 1.5%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-22" gradientUnits="userSpaceOnUse" x1="487.6" y1="362.0" x2="532.1" y2="485.4">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 9.8%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 2.8%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-23" gradientUnits="userSpaceOnUse" x1="1708.3" y1="404.6" x2="1738.7" y2="489.0">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 8%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 1%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-24" gradientUnits="userSpaceOnUse" x1="1210.4" y1="389.1" x2="1246.3" y2="488.5">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 8.1%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 1.1%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-25" gradientUnits="userSpaceOnUse" x1="-432.1" y1="358.1" x2="-385.7" y2="487.0">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 8.7%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 1.7%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-26" gradientUnits="userSpaceOnUse" x1="757.4" y1="381.4" x2="796.1" y2="488.6">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 8.2%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 1.2%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-27" gradientUnits="userSpaceOnUse" x1="247.4" y1="394.8" x2="281.5" y2="489.6">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 8.2%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 1.2%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-28" gradientUnits="userSpaceOnUse" x1="47.9" y1="400.4" x2="88.0" y2="511.8">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 11.7%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 4.7%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-29" gradientUnits="userSpaceOnUse" x1="1336.2" y1="358.8" x2="1390.9" y2="510.8">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 11.6%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 4.6%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-30" gradientUnits="userSpaceOnUse" x1="2394.8" y1="361.1" x2="2449.2" y2="511.8">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 11.4%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 4.4%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-31" gradientUnits="userSpaceOnUse" x1="680.6" y1="366.1" x2="733.4" y2="512.6">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 12.3%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 5.3%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-32" gradientUnits="userSpaceOnUse" x1="1722.8" y1="349.8" x2="1781.3" y2="512.0">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 11.3%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 4.3%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-33" gradientUnits="userSpaceOnUse" x1="-335.8" y1="351.8" x2="-277.3" y2="514.1">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 12.9%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 5.9%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-34" gradientUnits="userSpaceOnUse" x1="2129.4" y1="399.2" x2="2172.4" y2="518.5">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 13%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 6%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-35" gradientUnits="userSpaceOnUse" x1="297.9" y1="371.8" x2="352.6" y2="523.6">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 11.1%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 4.1%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-36" gradientUnits="userSpaceOnUse" x1="2102.6" y1="361.3" x2="2175.3" y2="562.9">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 14.2%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 7.2%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-37" gradientUnits="userSpaceOnUse" x1="544.1" y1="363.7" x2="616.5" y2="564.6">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 15.4%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 8.4%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-38" gradientUnits="userSpaceOnUse" x1="-87.1" y1="362.5" x2="-12.7" y2="568.9">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 14.8%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 7.8%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-39" gradientUnits="userSpaceOnUse" x1="1591.3" y1="382.9" x2="1664.3" y2="585.6">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 14.2%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 7.2%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-40" gradientUnits="userSpaceOnUse" x1="-522.9" y1="331.1" x2="-411.6" y2="640.0">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 17.8%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 10.8%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-41" gradientUnits="userSpaceOnUse" x1="1682.8" y1="402.4" x2="1773.0" y2="652.6">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 17.7%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 10.7%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-42" gradientUnits="userSpaceOnUse" x1="148.9" y1="329.9" x2="263.9" y2="649.0">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 18.1%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 11.1%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-43" gradientUnits="userSpaceOnUse" x1="2267.7" y1="353.0" x2="2382.6" y2="671.6">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 18.7%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 11.7%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-44" gradientUnits="userSpaceOnUse" x1="-355.7" y1="321.4" x2="-174.2" y2="824.8">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 20.8%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 13.8%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-45" gradientUnits="userSpaceOnUse" x1="2205.0" y1="342.7" x2="2379.9" y2="827.7">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 21.7%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 14.7%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-46" gradientUnits="userSpaceOnUse" x1="2390.5" y1="422.8" x2="2602.0" y2="1009.6">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 23.8%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 16.8%, var(--background))"/>
+    </linearGradient>
+    <linearGradient id="background-desktop-47" gradientUnits="userSpaceOnUse" x1="-625.5" y1="365.3" x2="-378.1" y2="1051.5">
+      <stop offset="0" style="stop-color: color-mix(in srgb, var(--accent) 23.5%, var(--background))"/>
+      <stop offset="1" style="stop-color: color-mix(in srgb, var(--accent) 16.5%, var(--background))"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#background-desktop-filter)">
+    <path d="M-50 -50H1970V1130H-50Z" fill="url(#background-desktop-1)"/>
+    <path d="M515 293A42 42 0 0 1 576 259A50 50 0 0 1 658 244A36 36 0 0 1 716 259A42 42 0 0 1 777 293A131 9 0 0 1 515 293Z" fill="url(#background-desktop-2)"/>
+    <path d="M209 309A32 32 0 0 1 255 282A38 38 0 0 1 317 270A29 29 0 0 1 365 267A40 40 0 0 1 430 286A29 29 0 0 1 471 309A131 9 0 0 1 209 309Z" fill="url(#background-desktop-3)"/>
+    <path d="M-254 301A49 49 0 0 1 -181 263A28 28 0 0 1 -135 257A40 40 0 0 1 -69 246A49 49 0 0 1 12 262A47 47 0 0 1 80 301A167 12 0 0 1 -254 301Z" fill="url(#background-desktop-4)"/>
+    <path d="M1113 292A56 56 0 0 1 1194 249A56 56 0 0 1 1286 234A37 37 0 0 1 1347 244A62 62 0 0 1 1437 292A162 13 0 0 1 1113 292Z" fill="url(#background-desktop-5)"/>
+    <path d="M1570 272A67 67 0 0 1 1667 216A38 38 0 0 1 1729 224A50 50 0 0 1 1812 237A46 46 0 0 1 1880 272A155 12 0 0 1 1570 272Z" fill="url(#background-desktop-6)"/>
+    <path d="M1964 283A64 64 0 0 1 2056 230A46 46 0 0 1 2130 211A74 74 0 0 1 2252 236A50 50 0 0 1 2320 283A178 16 0 0 1 1964 283Z" fill="url(#background-desktop-7)"/>
+    <path d="M81 168A71 71 0 0 1 182 107A124 124 0 0 1 384 64A84 84 0 0 1 517 110A71 71 0 0 1 620 168A270 18 0 0 1 81 168Z" fill="url(#background-desktop-8)"/>
+    <path d="M1281 121A60 60 0 0 1 1370 73A49 49 0 0 1 1440 33A55 55 0 0 1 1531 32A54 54 0 0 1 1618 52A74 74 0 0 1 1720 121A220 19 0 0 1 1281 121Z" fill="url(#background-desktop-9)"/>
+    <path d="M1837 153A93 93 0 0 1 1980 91A105 105 0 0 1 2145 34A87 87 0 0 1 2278 92A83 83 0 0 1 2403 153A283 21 0 0 1 1837 153Z" fill="url(#background-desktop-10)"/>
+    <path d="M-260 97A120 120 0 0 1 -94 -12A61 61 0 0 1 -1 -54A90 90 0 0 1 149 -60A137 137 0 0 1 360 27A84 84 0 0 1 480 97A370 31 0 0 1 -260 97Z" fill="url(#background-desktop-11)"/>
+    <path d="M1402 123A59 59 0 0 1 1488 74A76 76 0 0 1 1610 40A52 52 0 0 1 1695 28A94 94 0 0 1 1852 23A43 43 0 0 1 1912 63A86 86 0 0 1 2041 123A320 23 0 0 1 1402 123Z" fill="url(#background-desktop-12)"/>
+    <path d="M-50 421Q960 445 1970 421V1130H-50Z" fill="url(#background-desktop-13)"/>
+    <path d="M-50 500Q960 508 1970 500V1130H-50Z" fill="url(#background-desktop-14)"/>
+    <path d="M-50 558Q960 585 1970 558V1130H-50Z" fill="url(#background-desktop-15)"/>
+    <path d="M-50 794Q960 803 1970 794V1130H-50Z" fill="url(#background-desktop-16)"/>
+    <path d="M961 459L963 461L962 464L959 467L954 470L947 474L941 478L936 483L935 487L939 493L947 499L957 505L968 512L974 520L974 528L965 538L949 548L927 559L904 572L887 585L879 600L885 616L904 634L932 654L961 676L981 700L981 726L955 754L902 786L828 820L746 858L673 900L627 945L619 995L651 1050L712 1111L779 1177L1412 1177L1252 1111L1112 1050L1012 995L962 945L959 900L990 858L1036 820L1080 786L1107 754L1110 726L1091 700L1056 676L1013 654L973 634L944 616L929 600L929 585L941 572L958 559L975 548L988 538L993 528L990 520L982 512L969 505L957 499L948 493L943 487L942 483L946 478L952 474L958 470L963 467L965 464L965 461L963 459Z" fill="url(#background-desktop-17)"/>
+    <path d="M1198 485C1261 485 1277 390 1355 390C1454 390 1474 485 1552 485A177 14 0 0 1 1198 485Z" fill="url(#background-desktop-18)"/>
+    <path d="M1929 487C2009 487 2029 389 2130 389C2235 389 2257 487 2341 487A206 15 0 0 1 1929 487Z" fill="url(#background-desktop-19)"/>
+    <path d="M-149 488C-53 488 -29 371 90 371C169 371 184 488 247 488A198 18 0 0 1 -149 488Z" fill="url(#background-desktop-20)"/>
+    <path d="M1658 491C1776 491 1806 370 1954 370C2062 370 2084 491 2170 491A256 18 0 0 1 1658 491Z" fill="url(#background-desktop-21)"/>
+    <path d="M272 493C358 493 380 362 488 362C596 362 618 493 705 493A217 20 0 0 1 272 493Z" fill="url(#background-desktop-22)"/>
+    <path d="M1492 494C1578 494 1600 405 1708 405C1792 405 1809 494 1876 494A192 13 0 0 1 1492 494Z" fill="url(#background-desktop-23)"/>
+    <path d="M996 495C1082 495 1103 389 1210 389C1328 389 1351 495 1445 495A224 16 0 0 1 996 495Z" fill="url(#background-desktop-24)"/>
+    <path d="M-631 495C-552 495 -532 358 -432 358C-271 358 -239 495 -110 495A261 21 0 0 1 -631 495Z" fill="url(#background-desktop-25)"/>
+    <path d="M515 495C612 495 636 381 757 381C834 381 849 495 910 495A198 17 0 0 1 515 495Z" fill="url(#background-desktop-26)"/>
+    <path d="M3 496C101 496 125 395 247 395C321 395 336 496 395 496A196 15 0 0 1 3 496Z" fill="url(#background-desktop-27)"/>
+    <path d="M-116 519C-50 519 -34 400 48 400C181 400 208 519 314 519A215 18 0 0 1 -116 519Z" fill="url(#background-desktop-28)"/>
+    <path d="M1004 520C1137 520 1170 359 1336 359C1503 359 1536 520 1670 520A333 24 0 0 1 1004 520Z" fill="url(#background-desktop-29)"/>
+    <path d="M2038 521C2181 521 2216 361 2395 361C2519 361 2543 521 2642 521A302 24 0 0 1 2038 521Z" fill="url(#background-desktop-30)"/>
+    <path d="M370 522C494 522 525 366 681 366C790 366 812 522 900 522A265 23 0 0 1 370 522Z" fill="url(#background-desktop-31)"/>
+    <path d="M1444 522C1556 522 1584 350 1723 350C1868 350 1897 522 2013 522A284 26 0 0 1 1444 522Z" fill="url(#background-desktop-32)"/>
+    <path d="M-693 524C-550 524 -515 352 -336 352C-178 352 -146 524 -20 524A337 26 0 0 1 -693 524Z" fill="url(#background-desktop-33)"/>
+    <path d="M1878 526C1979 526 2004 399 2129 399C2220 399 2238 526 2310 526A216 19 0 0 1 1878 526Z" fill="url(#background-desktop-34)"/>
+    <path d="M-96 533C61 533 101 372 298 372C444 372 474 533 591 533A344 24 0 0 1 -96 533Z" fill="url(#background-desktop-35)"/>
+    <path d="M1555 576C1774 576 1829 361 2103 361C2277 361 2312 576 2452 576A449 32 0 0 1 1555 576Z" fill="url(#background-desktop-36)"/>
+    <path d="M179 577C325 577 362 364 544 364C712 364 746 577 880 577A350 32 0 0 1 179 577Z" fill="url(#background-desktop-37)"/>
+    <path d="M-495 582C-332 582 -291 362 -87 362C178 362 231 582 443 582A469 33 0 0 1 -495 582Z" fill="url(#background-desktop-38)"/>
+    <path d="M1069 598C1278 598 1330 383 1591 383C1780 383 1818 598 1968 598A450 32 0 0 1 1069 598Z" fill="url(#background-desktop-39)"/>
+    <path d="M-1195 659C-926 659 -859 331 -523 331C-206 331 -143 659 110 659A653 49 0 0 1 -1195 659Z" fill="url(#background-desktop-40)"/>
+    <path d="M1115 668C1342 668 1399 402 1683 402C1887 402 1928 668 2091 668A488 40 0 0 1 1115 668Z" fill="url(#background-desktop-41)"/>
+    <path d="M-505 669C-243 669 -178 330 149 330C474 330 540 669 800 669A652 51 0 0 1 -505 669Z" fill="url(#background-desktop-42)"/>
+    <path d="M1697 692C1925 692 1982 353 2268 353C2547 353 2603 692 2827 692A565 51 0 0 1 1697 692Z" fill="url(#background-desktop-43)"/>
+    <path d="M-1558 856C-1077 856 -957 321 -356 321C157 321 260 856 670 856A1114 80 0 0 1 -1558 856Z" fill="url(#background-desktop-44)"/>
+    <path d="M1259 858C1637 858 1732 343 2205 343C2618 343 2701 858 3031 858A886 77 0 0 1 1259 858Z" fill="url(#background-desktop-45)"/>
+    <path d="M1300 1047C1736 1047 1845 423 2390 423C2999 423 3121 1047 3608 1047A1154 94 0 0 1 1300 1047Z" fill="url(#background-desktop-46)"/>
+    <path d="M-2009 1095C-1456 1095 -1317 365 -625 365C-43 365 74 1095 540 1095A1275 109 0 0 1 -2009 1095Z" fill="url(#background-desktop-47)"/>
+  </g>
+</svg>
+  <main>
+    <header class="card profile">
+      <img class="photo" src="photo.jpg" alt="Toni Kangas">
+      <div class="details">
+        <h1>Toni Kangas</h1>
+        <p class="subtitle">Software Engineer</p>
+        <p class="description">I work as a Senior Engineer at UpCloud to improve developer experience through better tooling, integrations, and user interfaces. I also teach courses on software development tools. Occasionally, I speak at meetups and conferences.</p>
       </div>
-    </div>
+    </header>
+    <nav aria-label="Links">
+      <ul class="card links">
+        <li>
+          <a class="link" href="https://github.com/kangasta/" target="_blank" rel="noopener">
+            <span class="link-text">
+              <span class="link-title">GitHub</span>
+              <span class="description">See my GitHub profile for both personal and professional projects.</span>
+            </span>
+            <svg class="chevron" viewBox="0 0 16 16" aria-hidden="true">
+              <path d="m6 3 5 5-5 5"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a class="link" href="https://www.linkedin.com/in/tonikangas/" target="_blank" rel="noopener">
+            <span class="link-text">
+              <span class="link-title">LinkedIn</span>
+              <span class="description">I am not very active on LinkedIn, but you can see my professional background there.</span>
+            </span>
+            <svg class="chevron" viewBox="0 0 16 16" aria-hidden="true">
+              <path d="m6 3 5 5-5 5"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </nav>
   </main>
   <footer>
-    <a href="https://github.com/kangasta/">GitHub</a>
-    <a href="https://www.linkedin.com/in/tonikangas/">LinkedIn</a>
+    <p class="card credit">Created with <a href="https://github.com/kangasta/piacere" target="_blank" rel="noopener">piacere</a></p>
   </footer>
 </body>
-
 </html>
