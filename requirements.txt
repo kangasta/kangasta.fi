@@ -1,1 +1,1 @@
-piacere[screenshot]==0.2.0
+piacere[screenshot]==0.3.0
