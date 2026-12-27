@@ -1,8 +1,7 @@
 title: Toni Kangas
 subtitle: Software Engineer
 photo: profile-2048.jpg
-favicon: favicon.png
-description: I work as a Senior Engineer at UpCloud to improve developer experience through better tooling, integrations, and user interfaces. I also teach courses on software development tools. Occasionally, I speak at meetups and conferences.
+description: I work as a Senior Engineer at UpCloud to improve developer experience through better tooling, integrations, and user interfaces.
 cards:
   - type: links
     links:
